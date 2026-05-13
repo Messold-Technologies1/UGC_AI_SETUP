@@ -1,0 +1,18 @@
+# API
+fastapi==0.136.1
+uvicorn[standard]==0.46.0
+python-multipart==0.0.28
+
+# Agents
+langgraph==1.2.0
+langchain-anthropic==1.4.3
+
+# Audio (openai-whisper pulls torch and other deps as needed)
+openai-whisper==20250625
+elevenlabs==2.47.0
+deepl==1.30.0
+
+# Video / env
+moviepy==2.2.1
+opencv-python==4.13.0.92
+python-dotenv==1.2.2
